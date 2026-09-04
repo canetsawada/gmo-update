@@ -1,0 +1,20 @@
+# .NET build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+
+# Publish
+publish/
+*.dll
+*.exe
+*.pdb
+
+# IDE
+.vs/
+.idea/
+*.suo
+
+# Tool runtime data
+backup.json
